@@ -9,5 +9,4 @@ Questions:
      From the graph we can say that the most common stopwords that can be listed have highest count and those words do not specifically carry any meaning in the given context. This helps us to analyze how the data is scattered in the given data description for the details provided. 
  
 3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
-
-
+     Yes, we can provide a different visualization.
