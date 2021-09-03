@@ -10,3 +10,5 @@ Questions:
  
 3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
      Yes, we can provide a different visualization.
+  
+     
